@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "gerado_em": "2026-11-25T16:20:21",
+    "gerado_em": "2026-12-02T10:01:22",
     "fonte": "Mesa Executiva NS · gerado automaticamente por _gera_estrategia.py v2",
     "cenario": "fechamento_recente",
     "descricao": "Diretriz da Mesa Executiva pros sites operacionais. Adaptativa ao cenário (fechamento_recente / em_curso / apenas_fechado).",
@@ -69,12 +69,12 @@
     }
   ],
   "sessao": {
-    "data": "2026-11-25",
-    "data_br": "25/11/2026",
-    "snapshot_data": "25/11/2026",
+    "data": "2026-12-02",
+    "data_br": "02/12/2026",
+    "snapshot_data": "02/12/2026",
     "cenario": "fechamento_recente",
     "snapshot_fechamento": "One Page de FECHAMENTO · Torre de Controle BMG (Thais Santos, Jurídico BMG) · e-mail 03/11/2026 · base 30/09",
-    "snapshot_thais": "25/11/2026",
+    "snapshot_thais": "02/12/2026",
     "estoque_total": 10908
   },
   "bandeiras": [
@@ -147,8 +147,8 @@
     "total_meta": 619,
     "destaque_meta": 298,
     "destaque_nome": "CARTÃO - NÃO RECONHECE MODALIDADE",
-    "dias_uteis_restantes_mes": 4,
-    "pace_diario_necessario_destaque": 74.5,
+    "dias_uteis_restantes_mes": 0,
+    "pace_diario_necessario_destaque": 298.0,
     "foco": "Cartão–NR modalidade, Cartão–outros e CB–NR modalidade somam 518 dos 528 que faltam",
     "avoid": "Distração com Fraude RS (adiada temporariamente)"
   },
