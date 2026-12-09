@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "gerado_em": "2026-12-02T12:17:40",
+    "gerado_em": "2026-12-09T10:01:37",
     "fonte": "Mesa Executiva NS · gerado automaticamente por _gera_estrategia.py v2",
     "cenario": "fechamento_recente",
     "descricao": "Diretriz da Mesa Executiva pros sites operacionais. Adaptativa ao cenário (fechamento_recente / em_curso / apenas_fechado).",
@@ -69,12 +69,12 @@
     }
   ],
   "sessao": {
-    "data": "2026-12-02",
-    "data_br": "02/12/2026",
-    "snapshot_data": "02/12/2026",
+    "data": "2026-12-09",
+    "data_br": "09/12/2026",
+    "snapshot_data": "09/12/2026",
     "cenario": "fechamento_recente",
     "snapshot_fechamento": "One Page de FECHAMENTO · Torre de Controle BMG (Thais Santos, Jurídico BMG) · e-mail 03/11/2026 · base 30/09",
-    "snapshot_thais": "02/12/2026",
+    "snapshot_thais": "09/12/2026",
     "estoque_total": 10908
   },
   "bandeiras": [
