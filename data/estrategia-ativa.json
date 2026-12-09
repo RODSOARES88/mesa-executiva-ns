@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "gerado_em": "2026-12-09T12:17:28",
+    "gerado_em": "2026-12-09T18:44:13",
     "fonte": "Mesa Executiva NS · gerado automaticamente por _gera_estrategia.py v2",
     "cenario": "fechamento_recente",
     "descricao": "Diretriz da Mesa Executiva pros sites operacionais. Adaptativa ao cenário (fechamento_recente / em_curso / apenas_fechado).",
@@ -38,8 +38,8 @@
       "origem": "conselho"
     },
     {
-      "titulo": "Mutirão de CARTÃO - NÃO RECONHECE MODALIDADE desde 01/11 · meta BMG 298 (era 329)",
-      "razao_operacional": "Mês anterior fechou em 1,3% da carteira nesse produto. Mês atual: meta BMG 298 (era 329). Squad dedicada de despacho desde o dia 1.",
+      "titulo": "Mutirão nos 3 clusters de cartão do foco do banco · 577 dos 593 que faltam",
+      "razao_operacional": "Cartão - Não Reconhece Modalidade 4/296 · Cartão - Outros 15/281 · Cartão Benefício - Não Reconhece Modalidade 0/19. Squad dedicada de despacho nesses clusters até o fim do mês.",
       "icone": "⚡"
     },
     {
@@ -48,14 +48,9 @@
       "icone": "⚖️"
     },
     {
-      "titulo": "Ritmo de 75/dia útil nos 7 dias úteis restantes · meta 619",
-      "razao_operacional": "Acompanhar encerramentos por dia útil contra 75,4/d.u. até o fim do mês (One Page parcial 18/11).",
+      "titulo": "Ritmo de 35/dia útil nos 17 dias úteis restantes · meta 614",
+      "razao_operacional": "Acompanhar encerramentos por dia útil contra 34,9/d.u. até o fim do mês (One Page parcial 07/12).",
       "icone": "⏱️"
-    },
-    {
-      "titulo": "Ampliar pautas de acordo · hoje 9,9% dos encerramentos (rede 7,4%)",
-      "razao_operacional": "Montar pauta de acordo nos produtos foco desde a 1ª semana; perda provável primeiro.",
-      "icone": "🤝"
     },
     {
       "titulo": "Impulsões para extinção · começar pela lista de possíveis aptos ao encerramento",
@@ -73,7 +68,7 @@
     "data_br": "09/12/2026",
     "snapshot_data": "09/12/2026",
     "cenario": "fechamento_recente",
-    "snapshot_fechamento": "One Page de FECHAMENTO · Torre de Controle BMG (Thais Santos, Jurídico BMG) · e-mail 03/11/2026 · base 30/09",
+    "snapshot_fechamento": "DERIVADO · One Page oficial de fechamento de nov NÃO recebido · série anual do One Page 07/12 (jan–dez 3.323 − dez 21 = jan–nov 3.302) − out fechado 3.136 (One Page 03/11) = ~166",
     "snapshot_thais": "09/12/2026",
     "estoque_total": 10908
   },
@@ -81,31 +76,13 @@
     {
       "tipo": "mes_fechou_baixo",
       "severidade": "critica",
-      "titulo": "Outubro fechou em 31.1% (213/685)",
-      "descricao": "Resultado abaixo da meta acordada com BMG · fonte: One Page de FECHAMENTO · Torre de Controle BMG (Thais Santos, Jurídico BMG) · e-mail 03/11/2026 · base 30/09"
-    },
-    {
-      "tipo": "destaque_bmg_falhou",
-      "severidade": "critica",
-      "titulo": "CARTÃO - NÃO RECONHECE MODALIDADE fechou em 1,3% da carteira (meta 5,7%)",
-      "descricao": "Produto destacado pelo BMG · % do One Page de fechamento (o banco não manda o encerrado por produto no fechamento)."
-    },
-    {
-      "tipo": "destaque_bmg_falhou",
-      "severidade": "critica",
-      "titulo": "CARTÃO - OUTROS fechou em 2,2% da carteira (meta 5,7%)",
-      "descricao": "Produto destacado pelo BMG · % do One Page de fechamento (o banco não manda o encerrado por produto no fechamento)."
-    },
-    {
-      "tipo": "destaque_bmg_falhou",
-      "severidade": "critica",
-      "titulo": "CARTÃO BENEFÍCIO - NÃO RECONHECE MODALIDADE fechou em 1,4% da carteira (meta 5,7%)",
-      "descricao": "Produto destacado pelo BMG · % do One Page de fechamento (o banco não manda o encerrado por produto no fechamento)."
+      "titulo": "Novembro fechou em ~26,8% (~166/619 · derivado, oficial a confirmar)",
+      "descricao": "Resultado abaixo da meta acordada com BMG · fonte: DERIVADO · One Page oficial de fechamento de nov NÃO recebido · série anual do One Page 07/12 (jan–dez 3.323 − dez 21 = jan–nov 3.302) − out fechado 3.136 (One Page 03/11) = ~166"
     },
     {
       "tipo": "ritmo_exigido",
       "severidade": "critica",
-      "titulo": "Meta do mês exige 75,4/dia útil · o mês anterior rodou 10,1",
+      "titulo": "Meta do mês exige 34,9/dia útil · o mês anterior rodou 8,7",
       "descricao": "Acelerar 0% desde a 1ª semana — o banco pediu ritmo sem concentrar no fim do mês,"
     },
     {
@@ -143,13 +120,13 @@
     "pct": 29.8
   },
   "meta_mes_ativo": {
-    "mes": "2026-11",
-    "total_meta": 619,
-    "destaque_meta": 298,
+    "mes": "2026-12",
+    "total_meta": 614,
+    "destaque_meta": 296,
     "destaque_nome": "CARTÃO - NÃO RECONHECE MODALIDADE",
-    "dias_uteis_restantes_mes": 0,
-    "pace_diario_necessario_destaque": 298.0,
-    "foco": "Cartão–NR modalidade, Cartão–outros e CB–NR modalidade somam 518 dos 528 que faltam",
+    "dias_uteis_restantes_mes": 17,
+    "pace_diario_necessario_destaque": 17.4,
+    "foco": "Cartão–NR modalidade, Cartão–outros e CB–NR modalidade somam 577 dos 593 que faltam",
     "avoid": "Distração com Fraude RS (adiada temporariamente)"
   },
   "priorizar": [
@@ -159,14 +136,14 @@
     "Acordos pós-sentença em casos com perda provável (reduz exposição e encerra mais rápido)"
   ],
   "evitar": [
-    "Acordos pré-sentença em <b>Modalidade</b> em MG (temos 49.6% de êxito — vale levar até a sentença) · ⚠️ em tensão com o pedido do banco de ampliar acordos (One Page 02/10): acordo onde a perda é provável",
+    "Acordos pré-sentença em <b>Modalidade</b> em MG (temos 49.6% de êxito — vale levar até a sentença)",
     "Concentrar tempo de advogado sênior em <b>Fraude RS</b> (23.4% êxito · rende mais em Modalidade)",
     "Distribuir capacidade igualmente — concentrar no destaque do BMG"
   ],
   "kpis_resumo": {
     "taxa_exito_carteira": 39.4,
-    "mes_fechado_pct": 31.1,
-    "destaque_bmg_meta": 298,
-    "destaque_bmg_realizado_anterior": 73
+    "mes_fechado_pct": 26.8,
+    "destaque_bmg_meta": 296,
+    "destaque_bmg_realizado_anterior": null
   }
 }
