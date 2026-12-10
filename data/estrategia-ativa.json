@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "gerado_em": "2026-12-09T18:44:13",
+    "gerado_em": "2026-12-10T15:45:31",
     "fonte": "Mesa Executiva NS · gerado automaticamente por _gera_estrategia.py v2",
     "cenario": "fechamento_recente",
     "descricao": "Diretriz da Mesa Executiva pros sites operacionais. Adaptativa ao cenário (fechamento_recente / em_curso / apenas_fechado).",
@@ -64,12 +64,12 @@
     }
   ],
   "sessao": {
-    "data": "2026-12-09",
-    "data_br": "09/12/2026",
-    "snapshot_data": "09/12/2026",
+    "data": "2026-12-10",
+    "data_br": "10/12/2026",
+    "snapshot_data": "10/12/2026",
     "cenario": "fechamento_recente",
     "snapshot_fechamento": "DERIVADO · One Page oficial de fechamento de nov NÃO recebido · série anual do One Page 07/12 (jan–dez 3.323 − dez 21 = jan–nov 3.302) − out fechado 3.136 (One Page 03/11) = ~166",
-    "snapshot_thais": "09/12/2026",
+    "snapshot_thais": "10/12/2026",
     "estoque_total": 10908
   },
   "bandeiras": [
@@ -124,8 +124,8 @@
     "total_meta": 614,
     "destaque_meta": 296,
     "destaque_nome": "CARTÃO - NÃO RECONHECE MODALIDADE",
-    "dias_uteis_restantes_mes": 17,
-    "pace_diario_necessario_destaque": 17.4,
+    "dias_uteis_restantes_mes": 16,
+    "pace_diario_necessario_destaque": 18.5,
     "foco": "Cartão–NR modalidade, Cartão–outros e CB–NR modalidade somam 577 dos 593 que faltam",
     "avoid": "Distração com Fraude RS (adiada temporariamente)"
   },
